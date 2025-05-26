@@ -1,0 +1,57 @@
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\bin\Debug\net6.0\Labirinto.exe
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\bin\Debug\net6.0\Labirinto.deps.json
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\bin\Debug\net6.0\Labirinto.runtimeconfig.json
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\bin\Debug\net6.0\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\bin\Debug\net6.0\Labirinto.pdb
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.GeneratedMSBuildEditorConfig.editorconfig
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.AssemblyInfoInputs.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.AssemblyInfo.cs
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.csproj.CoreCompileInputs.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\refint\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.pdb
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\Labirinto.genruntimeconfig.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\LabirintoRato2024\obj\Debug\net6.0\ref\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.exe
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.deps.json
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.runtimeconfig.json
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.pdb
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.GeneratedMSBuildEditorConfig.editorconfig
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.AssemblyInfoInputs.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.AssemblyInfo.cs
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.csproj.CoreCompileInputs.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\refint\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.pdb
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.genruntimeconfig.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Dinâmica\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\ref\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.exe
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.deps.json
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.runtimeconfig.json
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.pdb
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.GeneratedMSBuildEditorConfig.editorconfig
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.AssemblyInfoInputs.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.AssemblyInfo.cs
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.csproj.CoreCompileInputs.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\refint\Labirinto.dll
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.pdb
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.genruntimeconfig.cache
+D:\mef\IF\Estrutura de Dados I\Semana 4 - Pilha Encadeada\TrabalhoLabirinto\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\ref\Labirinto.dll
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.exe
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.deps.json
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.runtimeconfig.json
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.dll
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\bin\Debug\net6.0\Labirinto.pdb
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.AssemblyInfoInputs.cache
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.AssemblyInfo.cs
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.csproj.CoreCompileInputs.cache
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.sourcelink.json
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.dll
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\refint\Labirinto.dll
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.pdb
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\Labirinto.genruntimeconfig.cache
+C:\Users\azeve\Source\Repos\LabirintoRato2024ModeloAlunos\Labirinto\obj\Debug\net6.0\ref\Labirinto.dll

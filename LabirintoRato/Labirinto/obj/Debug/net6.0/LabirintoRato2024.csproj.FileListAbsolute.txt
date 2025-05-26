@@ -1,0 +1,14 @@
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.AssemblyInfoInputs.cache
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.AssemblyInfo.cs
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.csproj.CoreCompileInputs.cache
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\bin\Debug\net6.0\LabirintoRato2024.exe
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\bin\Debug\net6.0\LabirintoRato2024.deps.json
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\bin\Debug\net6.0\LabirintoRato2024.runtimeconfig.json
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\bin\Debug\net6.0\LabirintoRato2024.dll
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\bin\Debug\net6.0\LabirintoRato2024.pdb
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.dll
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\refint\LabirintoRato2024.dll
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.pdb
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\LabirintoRato2024.genruntimeconfig.cache
+C:\Users\Matheus\OneDrive\Documentos\Visual Studio 2022\Projects\LabirintoRato2024\LabirintoRato2024\obj\Debug\net6.0\ref\LabirintoRato2024.dll
